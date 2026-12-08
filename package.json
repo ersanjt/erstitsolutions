@@ -19,21 +19,21 @@
     "deploy": "node --env-file-if-exists=.env.deploy scripts/deploy.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@biomejs/biome": "^2.5.15",
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.10",
     "@fontsource/unbounded": "^5.3.0",
-    "@playwright/test": "^1.64.1",
-    "html-validate": "^11.17.0",
-    "linkedom": "^0.18.13",
+    "@playwright/test": "^1.65.2",
+    "html-validate": "^11.25.0",
+    "linkedom": "^0.18.15",
     "opentype.js": "^2.0.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "vite": "^6.3.5"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/vazirmatn": "^5.3.0",
     "@fontsource/geist-mono": "^5.3.0",
-    "gsap": "^3.15.0",
-    "lenis": "^1.3.27"
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30"
   }
 }
